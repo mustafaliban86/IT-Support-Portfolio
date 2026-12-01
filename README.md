@@ -8,6 +8,8 @@ This portfolio documents practical troubleshooting exercises performed in a virt
 
 **Career Focus:** Help Desk Technician | Service Desk Analyst | Technical Support Specialist | Technical Analyst
 
+**Long-Term Career Goal:** Identity and Access Management (IAM)
+
 ---
 
 ## Technical Skills
@@ -24,11 +26,13 @@ This portfolio documents practical troubleshooting exercises performed in a virt
 - Employee onboarding and offboarding
 - Group Policy configuration
 - Domain joining and authentication
+- Domain controller discovery
 
 **Networking**
 - TCP/IP configuration
-- DNS troubleshooting
+- DNS configuration and troubleshooting
 - Static IP addressing
+- Subnet troubleshooting
 - Network connectivity testing
 - Network share access
 
@@ -39,7 +43,7 @@ This portfolio documents practical troubleshooting exercises performed in a virt
 - Task Manager
 - Resource Monitor
 - Windows Services
-- `ipconfig`, `ping`, `nslookup`, `gpresult`, `icacls`
+- `ipconfig`, `ping`, `nslookup`, `gpresult`, `icacls`, `nltest`
 
 **Additional Skills**
 - Incident investigation
@@ -93,15 +97,27 @@ This environment allows me to practice enterprise IT support scenarios, includin
 
 ---
 
+## Network Troubleshooting Labs
+
+| Lab | Project | Skills Demonstrated |
+|---|---|---|
+| NET-001 | [IP Address Troubleshooting](Network-Troubleshooting/NET-001-IP-Address-Troubleshooting.md) | IPv4 configuration, subnet troubleshooting, and connectivity |
+| NET-002 | [DNS Troubleshooting](Network-Troubleshooting/NET-002-DNS-Troubleshooting.md) | DNS resolution, troubleshooting, and domain controller discovery |
+
+---
+
 ## Upcoming Projects
 
 I'm continuing to expand this portfolio with additional hands-on labs covering:
 
-- Network troubleshooting
+- DHCP configuration and troubleshooting
+- Advanced network connectivity diagnostics
 - Microsoft 365 support
 - Hardware and peripheral troubleshooting
 - Service Desk ticket management
 - ITSM processes and documentation
+
+As I continue developing my technical support skills, I also plan to expand into Identity and Access Management (IAM), building on my experience with Active Directory, user provisioning, access permissions, and authentication troubleshooting.
 
 ---
 
@@ -123,4 +139,4 @@ This repository demonstrates my commitment to maintaining and expanding my techn
 
 Each project includes documentation and screenshot evidence showing the troubleshooting or administrative tasks performed.
 
-**Current Portfolio:** 13 documented labs across Active Directory and Windows Troubleshooting.
+**Current Portfolio:** 15 documented labs across Active Directory, Windows Troubleshooting, and Network Troubleshooting.
