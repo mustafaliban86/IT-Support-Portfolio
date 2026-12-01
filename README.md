@@ -103,7 +103,7 @@ This environment allows me to practice enterprise IT support scenarios, includin
 |---|---|---|
 | NET-001 | [IP Address Troubleshooting](Network-Troubleshooting/NET-001-IP-Address-Troubleshooting.md) | IPv4 configuration, subnet troubleshooting, and connectivity |
 | NET-002 | [DNS Troubleshooting](Network-Troubleshooting/NET-002-DNS-Troubleshooting.md) | DNS resolution, troubleshooting, and domain controller discovery |
-
+| NET-003 | [DHCP Configuration & Troubleshooting](Network-Troubleshooting/NET-003-DHCP-Configuration-Troubleshooting.md) | DHCP administration, APIPA troubleshooting, and connectivity recovery |
 ---
 
 ## Upcoming Projects
@@ -139,4 +139,4 @@ This repository demonstrates my commitment to maintaining and expanding my techn
 
 Each project includes documentation and screenshot evidence showing the troubleshooting or administrative tasks performed.
 
-**Current Portfolio:** 15 documented labs across Active Directory, Windows Troubleshooting, and Network Troubleshooting.
+**Current Portfolio:** 16 documented labs across Active Directory, Windows Troubleshooting, and Network Troubleshooting.
