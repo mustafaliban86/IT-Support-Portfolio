@@ -4,57 +4,126 @@ Welcome to my hands-on IT Support portfolio.
 
 I'm an IT support professional with previous experience in technical troubleshooting, customer support, incident resolution, and service desk operations.
 
-This portfolio documents practical troubleshooting exercises performed in a virtualized Windows environment. Each lab includes a support scenario, troubleshooting procedures, verification results, and screenshot evidence.
+This repository documents practical IT support scenarios completed in a virtualized Windows environment. Each project demonstrates technical troubleshooting, system administration, problem-solving, and the ability to investigate and resolve common IT support issues.
 
-**Career Focus:** Help Desk Technician | Service Desk Analyst | Technical Support Specialist | Technical Analyst
+My goal is to demonstrate practical technical skills through documented troubleshooting procedures, verification results, and screenshot evidence.
+
+**Career Focus:** Help Desk Technician | Service Desk Analyst | IT Support Specialist | Technical Support Specialist | Technical Analyst
 
 **Long-Term Career Goal:** Identity and Access Management (IAM)
 
 ---
 
+## Portfolio Overview
+
+This portfolio currently includes **18 completed hands-on IT support labs** covering Windows administration, Active Directory, and networking.
+
+| Technical Area | Completed Labs | Focus |
+|---|---:|---|
+| Active Directory Administration | 8 | User accounts, security groups, access management, and Group Policy |
+| Windows Troubleshooting | 5 | System diagnostics, Event Viewer, Windows services, and permissions |
+| Network Troubleshooting | 5 | TCP/IP, DNS, DHCP, network connectivity, and performance diagnostics |
+| **Total** | **18** | **Hands-on IT Support Projects** |
+
+All projects are performed within a virtualized environment using Windows Server 2025, Windows 11 Pro, and Oracle VirtualBox.
+
+Each lab includes documented technical procedures and troubleshooting evidence.
+
+---
+
 ## Technical Skills
 
-**Operating Systems**
-- Windows 11
-- Windows Server 2025
-- Windows troubleshooting and administration
+### Operating Systems & Administration
 
-**Active Directory**
+- Windows 11 administration and troubleshooting
+- Windows Server 2025 administration
+- Windows services management
+- Windows Update troubleshooting
+- Windows user profile troubleshooting
+- System performance diagnostics
+- Windows event log investigation
+
+### Active Directory & Access Management
+
+- Active Directory Domain Services (AD DS)
 - User account administration
 - Password resets and account unlocks
 - Security group management
 - Employee onboarding and offboarding
-- Group Policy configuration
-- Domain joining and authentication
+- User provisioning and account deactivation
+- Group Policy configuration and troubleshooting
+- NTFS and shared folder permissions
+- Windows domain joining
 - Domain controller discovery
+- Authentication infrastructure troubleshooting
 
-**Networking**
-- TCP/IP configuration
-- DNS configuration and troubleshooting
-- Static IP addressing
-- Subnet troubleshooting
-- Network connectivity testing
-- Network share access
+### Networking
 
-**Troubleshooting Tools**
+- TCP/IP configuration and troubleshooting
+- IPv4 addressing and subnet troubleshooting
+- Static and dynamic IP configuration
+- DNS configuration, resolution, and troubleshooting
+- DHCP Server installation and administration
+- DHCP scope configuration and lease management
+- APIPA identification and troubleshooting
+- Network connectivity and latency diagnostics
+- TCP port connectivity testing
+- LDAP, Kerberos, and SMB port troubleshooting
+- Windows Defender Firewall configuration
+- Network adapter administration and troubleshooting
+- Packet loss investigation
+- Network path analysis
+
+### Troubleshooting Tools & Technologies
+
 - Windows PowerShell
 - Command Prompt
 - Event Viewer
 - Task Manager
 - Resource Monitor
 - Windows Services
-- `ipconfig`, `ping`, `nslookup`, `gpresult`, `icacls`, `nltest`
+- Active Directory Users and Computers (ADUC)
+- Group Policy Management
+- Windows Server Manager
+- DHCP Manager
+- Windows Defender Firewall
+- Oracle VirtualBox
 
-**Additional Skills**
-- Incident investigation
+**Command-Line & PowerShell Tools**
+
+- `ipconfig`
+- `ping`
+- `tracert`
+- `pathping`
+- `nslookup`
+- `nltest`
+- `netstat`
+- `Test-NetConnection`
+- `Get-NetAdapter`
+- `Get-NetTCPConnection`
+- `Get-NetAdapterStatistics`
+- `Get-CimInstance`
+- `Get-Service`
+- `gpresult`
+- `icacls`
+
+### Service Desk & Technical Support
+
+- Incident investigation and troubleshooting
 - Root cause analysis
+- Account access troubleshooting
 - Technical documentation
-- Access permissions management
-- Service Desk support
+- User provisioning and access management
+- Issue resolution and escalation
+- Customer communication
+- Service Desk operations
+- Troubleshooting verification and recovery
 
 ---
 
 ## Home Lab Environment
+
+My home lab is designed to simulate common enterprise IT environments and provide practical experience with Windows administration, Active Directory, and network troubleshooting.
 
 | Component | Configuration |
 |---|---|
@@ -62,15 +131,30 @@ This portfolio documents practical troubleshooting exercises performed in a virt
 | Domain Controller | Windows Server 2025 |
 | Client Workstation | Windows 11 Pro |
 | Active Directory Domain | mustafalab.local |
-| Virtual Network | VirtualBox Internal Network |
-| Server IP | 192.168.10.10 |
-| Workstation IP | 192.168.10.20 |
+| Virtual Network | VirtualBox Internal Network (MustafaLab) |
+| Domain Controller IP | 192.168.10.10 |
+| Workstation IP | DHCP-assigned (192.168.10.100 currently) |
+| DHCP Server | Windows Server 2025 |
+| DHCP Address Pool | 192.168.10.100–192.168.10.150 |
+| DNS Server | 192.168.10.10 |
+| Subnet Mask | 255.255.255.0 |
 
-This environment allows me to practice enterprise IT support scenarios, including domain authentication, access management, networking, and Windows troubleshooting.
+The lab environment supports hands-on exercises involving:
+
+- Active Directory administration
+- User authentication and access management
+- Group Policy configuration
+- Windows endpoint troubleshooting
+- DNS and DHCP administration
+- TCP/IP connectivity troubleshooting
+- Network service diagnostics
+- System and network recovery
 
 ---
 
 ## Active Directory Labs
+
+These projects demonstrate hands-on experience with Active Directory administration, user account management, access permissions, and Windows domain environments.
 
 | Lab | Project | Skills Demonstrated |
 |---|---|---|
@@ -87,6 +171,8 @@ This environment allows me to practice enterprise IT support scenarios, includin
 
 ## Windows Troubleshooting Labs
 
+These projects focus on diagnosing and resolving common Windows operating system issues encountered in Help Desk and technical support environments.
+
 | Lab | Project | Skills Demonstrated |
 |---|---|---|
 | WIN-001 | [High CPU Troubleshooting](Windows-Troubleshooting/WIN-001-High-CPU-Troubleshooting.md) | Performance diagnostics |
@@ -99,6 +185,8 @@ This environment allows me to practice enterprise IT support scenarios, includin
 
 ## Network Troubleshooting Labs
 
+These projects demonstrate hands-on network troubleshooting, including IP configuration, DNS and DHCP administration, TCP port connectivity, and network performance diagnostics.
+
 | Lab | Project | Skills Demonstrated |
 |---|---|---|
 | NET-001 | [IP Address Troubleshooting](Network-Troubleshooting/NET-001-IP-Address-Troubleshooting.md) | IPv4 configuration, subnet troubleshooting, and connectivity |
@@ -106,32 +194,62 @@ This environment allows me to practice enterprise IT support scenarios, includin
 | NET-003 | [DHCP Configuration & Troubleshooting](Network-Troubleshooting/NET-003-DHCP-Configuration-Troubleshooting.md) | DHCP administration, APIPA troubleshooting, and connectivity recovery |
 | NET-004 | [Network Connectivity & Port Troubleshooting](Network-Troubleshooting/NET-004-Network-Connectivity-Port-Troubleshooting.md) | TCP/IP diagnostics, LDAP port troubleshooting, Windows Firewall, and service connectivity |
 | NET-005 | [Network Performance & Troubleshooting](Network-Troubleshooting/NET-005-Network-Performance-Troubleshooting.md) | Latency analysis, packet loss investigation, network adapter troubleshooting, and connectivity recovery |
+
 ---
 
 ## Upcoming Projects
 
-I'm continuing to expand this portfolio with additional hands-on labs covering:
+I'm continuing to expand this portfolio with additional hands-on projects focused on modern IT support environments.
 
-- DHCP configuration and troubleshooting
-- Advanced network connectivity diagnostics
-- Microsoft 365 support
-- Hardware and peripheral troubleshooting
+### Microsoft 365 & Cloud Administration
+
+- Microsoft 365 user administration
+- Microsoft 365 license management
+- Microsoft Entra ID fundamentals
+- Cloud-based account troubleshooting
+- Multi-Factor Authentication (MFA) configuration and troubleshooting
+
+### Hardware & Endpoint Support
+
+- Hardware troubleshooting
+- Printer and peripheral troubleshooting
+- Device connectivity issues
+- Windows endpoint diagnostics
+
+### Service Desk & ITSM
+
+- Incident ticket creation and documentation
 - Service Desk ticket management
-- ITSM processes and documentation
+- Incident prioritization and escalation
+- ITSM processes and workflows
 
-As I continue developing my technical support skills, I also plan to expand into Identity and Access Management (IAM), building on my experience with Active Directory, user provisioning, access permissions, and authentication troubleshooting.
+### Identity & Access Management — Future Specialization
+
+My long-term career goal is to transition into Identity and Access Management (IAM).
+
+Future projects will expand on my Active Directory experience and introduce additional identity technologies and security concepts, including:
+
+- Microsoft Entra ID administration
+- Role-Based Access Control (RBAC)
+- Identity lifecycle management
+- Multi-Factor Authentication (MFA)
+- Conditional Access
+- Identity provisioning and deprovisioning
+- Authentication protocols and identity security fundamentals
 
 ---
 
 ## Professional Background
 
-My background combines hands-on technical support experience with customer service, incident investigation, and issue resolution.
+My professional background combines previous hands-on IT support experience with customer service, incident investigation, and technical issue resolution.
 
-I have previously supported users with account access issues, Windows troubleshooting, software problems, and technical support requests.
+In previous technical support roles, I supported users with Windows troubleshooting, account access issues, software problems, and technical support requests.
 
-My more recent customer support experience strengthened my ability to manage escalations, investigate complex issues, document resolutions, and communicate clearly with customers.
+My experience includes working with Active Directory, ServiceNow, remote support technologies, and troubleshooting user access and workstation issues.
 
-I'm continuing to develop my technical skills through practical labs and professional IT training.
+My more recent customer support experience strengthened my ability to investigate complex issues, manage escalations, document resolutions, and communicate effectively with customers.
+
+I'm continuing to strengthen and expand my technical skills through practical labs, self-directed learning, and professional IT training.
 
 ---
 
@@ -139,6 +257,12 @@ I'm continuing to develop my technical skills through practical labs and profess
 
 This repository demonstrates my commitment to maintaining and expanding my technical support skills through hands-on practice.
 
-Each project includes documentation and screenshot evidence showing the troubleshooting or administrative tasks performed.
+Rather than relying solely on coursework or theoretical knowledge, I use practical troubleshooting scenarios to demonstrate how I investigate problems, identify root causes, implement solutions, and verify successful resolution.
 
-**Current Portfolio:** 16 documented labs across Active Directory, Windows Troubleshooting, and Network Troubleshooting.
+Each completed project includes technical documentation and screenshot evidence of the tasks performed.
+
+My immediate career focus is on Help Desk, Service Desk, IT Support, and Technical Support opportunities, while continuing to develop the technical foundation needed for future specialization in Identity and Access Management.
+
+**Current Portfolio: 18 completed hands-on IT Support labs across Active Directory Administration, Windows Troubleshooting, and Network Troubleshooting.**
+
+**Next Focus: Microsoft 365 Administration, Cloud Identity, and Service Desk Operations.**
