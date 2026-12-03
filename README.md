@@ -4,9 +4,9 @@ Welcome to my hands-on IT Support portfolio.
 
 I'm an IT support professional with previous experience in technical troubleshooting, customer support, incident resolution, and service desk operations.
 
-This repository documents practical IT support scenarios completed in a virtualized Windows environment. Each project demonstrates technical troubleshooting, system administration, problem-solving, and the ability to investigate and resolve common IT support issues.
+This repository documents practical IT support scenarios completed through a virtualized Windows home lab and interactive cloud administration simulations. Each project demonstrates technical troubleshooting, system administration, problem-solving, or identity and access management fundamentals.
 
-My goal is to demonstrate practical technical skills through documented troubleshooting procedures, verification results, and screenshot evidence.
+My goal is to demonstrate practical technical skills through documented procedures, verification results, and screenshot evidence.
 
 **Career Focus:** Help Desk Technician | Service Desk Analyst | IT Support Specialist | Technical Support Specialist | Technical Analyst
 
@@ -16,18 +16,19 @@ My goal is to demonstrate practical technical skills through documented troubles
 
 ## Portfolio Overview
 
-This portfolio currently includes **18 completed hands-on IT support labs** covering Windows administration, Active Directory, and networking.
+This portfolio currently includes **19 completed hands-on IT support labs and administration simulations** covering Windows administration, Active Directory, networking, and cloud identity management.
 
 | Technical Area | Completed Labs | Focus |
 |---|---:|---|
 | Active Directory Administration | 8 | User accounts, security groups, access management, and Group Policy |
 | Windows Troubleshooting | 5 | System diagnostics, Event Viewer, Windows services, and permissions |
 | Network Troubleshooting | 5 | TCP/IP, DNS, DHCP, network connectivity, and performance diagnostics |
-| **Total** | **18** | **Hands-on IT Support Projects** |
+| Microsoft 365 & Cloud Identity | 1 | Cloud user provisioning, security groups, RBAC, and least privilege |
+| **Total** | **19** | **IT Support Labs & Administration Simulations** |
 
-All projects are performed within a virtualized environment using Windows Server 2025, Windows 11 Pro, and Oracle VirtualBox.
+The portfolio includes independent hands-on projects completed using Windows Server 2025, Windows 11 Pro, and Oracle VirtualBox, along with simulated Microsoft 365 administration workflows.
 
-Each lab includes documented technical procedures and troubleshooting evidence.
+Each project includes documented technical procedures and verification evidence.
 
 ---
 
@@ -56,6 +57,18 @@ Each lab includes documented technical procedures and troubleshooting evidence.
 - Windows domain joining
 - Domain controller discovery
 - Authentication infrastructure troubleshooting
+
+### Microsoft 365 & Cloud Identity Fundamentals
+
+- Simulated Microsoft 365 administration workflows
+- Cloud user account provisioning
+- User account property configuration
+- Security group membership administration
+- Role-Based Access Control (RBAC) fundamentals
+- Least-privilege access assignment
+- User account status verification
+- Cloud identity onboarding procedures
+- Administrative role assignment and verification
 
 ### Networking
 
@@ -88,6 +101,7 @@ Each lab includes documented technical procedures and troubleshooting evidence.
 - DHCP Manager
 - Windows Defender Firewall
 - Oracle VirtualBox
+- ExamIT Lab — Microsoft 365 Administration Simulator
 
 **Command-Line & PowerShell Tools**
 
@@ -150,6 +164,8 @@ The lab environment supports hands-on exercises involving:
 - Network service diagnostics
 - System and network recovery
 
+**Cloud Administration Training:** Microsoft 365 and cloud identity exercises are performed through independent training simulations. These exercises do not modify a live Microsoft 365 tenant.
+
 ---
 
 ## Active Directory Labs
@@ -197,17 +213,44 @@ These projects demonstrate hands-on network troubleshooting, including IP config
 
 ---
 
+## Microsoft 365 & Cloud Identity Labs
+
+These projects demonstrate simulated Microsoft 365 administration workflows, cloud identity management, user provisioning, and access control.
+
+The exercises are completed using ExamIT Lab, an independent Microsoft 365 administration simulator. No live Microsoft 365 tenant or production identities are modified.
+
+| Lab | Project | Skills Demonstrated | Environment |
+|---|---|---|---|
+| M365-001 | [Cloud User Onboarding & Access Management](Microsoft-365/M365-001-Cloud-User-Onboarding.md) | Cloud user provisioning, security group membership, RBAC, and least privilege | ExamIT Lab Simulation |
+
+### M365-001 — Project Highlights
+
+Completed a simulated onboarding request for a new Finance reporting analyst.
+
+- Created and enabled a cloud user account.
+- Configured employee department information.
+- Assigned Finance Operations security group membership.
+- Granted Reports Reader access.
+- Verified that Global Administrator permissions were not assigned.
+- Successfully completed all four simulation assessment requirements.
+
+**Assessment Result: 4/4 Completed**
+
+---
+
 ## Upcoming Projects
 
 I'm continuing to expand this portfolio with additional hands-on projects focused on modern IT support environments.
 
 ### Microsoft 365 & Cloud Administration
 
-- Microsoft 365 user administration
+- Cloud employee offboarding and access removal
 - Microsoft 365 license management
 - Microsoft Entra ID fundamentals
 - Cloud-based account troubleshooting
 - Multi-Factor Authentication (MFA) configuration and troubleshooting
+- Cloud security group administration
+- Administrative role management and least-privilege access
 
 ### Hardware & Endpoint Support
 
@@ -227,7 +270,7 @@ I'm continuing to expand this portfolio with additional hands-on projects focuse
 
 My long-term career goal is to transition into Identity and Access Management (IAM).
 
-Future projects will expand on my Active Directory experience and introduce additional identity technologies and security concepts, including:
+Future projects will expand on my Active Directory and simulated cloud identity administration experience and introduce additional technologies and security concepts, including:
 
 - Microsoft Entra ID administration
 - Role-Based Access Control (RBAC)
@@ -255,14 +298,16 @@ I'm continuing to strengthen and expand my technical skills through practical la
 
 ## Portfolio Purpose
 
-This repository demonstrates my commitment to maintaining and expanding my technical support skills through hands-on practice.
+This repository demonstrates my commitment to maintaining and expanding my technical support skills through hands-on practice and guided administration simulations.
 
 Rather than relying solely on coursework or theoretical knowledge, I use practical troubleshooting scenarios to demonstrate how I investigate problems, identify root causes, implement solutions, and verify successful resolution.
+
+For cloud administration exercises, I document simulated provisioning and access management workflows, including configuration decisions and assessment results.
 
 Each completed project includes technical documentation and screenshot evidence of the tasks performed.
 
 My immediate career focus is on Help Desk, Service Desk, IT Support, and Technical Support opportunities, while continuing to develop the technical foundation needed for future specialization in Identity and Access Management.
 
-**Current Portfolio: 18 completed hands-on IT Support labs across Active Directory Administration, Windows Troubleshooting, and Network Troubleshooting.**
+**Current Portfolio: 19 completed IT Support labs and administration simulations across Active Directory, Windows Troubleshooting, Network Troubleshooting, and Microsoft 365 Cloud Identity.**
 
 **Next Focus: Microsoft 365 Administration, Cloud Identity, and Service Desk Operations.**
